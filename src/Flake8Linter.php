@@ -58,7 +58,7 @@ final class Flake8Linter extends PythonExternalLinter {
       ),
       'flake8.extensions' => array(
         'type' => 'optional map<string, string>',
-        'help' => pht('Map of extension names to version requirments.'),
+        'help' => pht('Map of extension names to version requirements.'),
       ),
       'flake8.python' => array(
         'type' => 'optional string',

@@ -141,7 +141,7 @@ final class ApacheThriftLinter extends PinterestExternalLinter {
 
   protected function parseLinterOutput($path, $err, $stdout, $stderr) {
     // Resolve the active path relative to the project root. This is used
-    // below to compare against absolute paths produce by the Thrift compiler.
+    // below to compare against absolute paths produced by the Thrift compiler.
     $abspath = Filesystem::resolvePath($path, $this->getProjectRoot());
 
     // The Thrift compiler sends warnings to STDOUT and errors to STDERR. The

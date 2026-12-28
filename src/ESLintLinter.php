@@ -127,7 +127,7 @@ final class ESLintLinter extends NodeExternalLinter {
 
     foreach ($json as $file) {
       foreach ($file['messages'] as $offense) {
-        // Skip file ignored warning: if a file is ignored by .eslintingore
+        // Skip file ignored warning: if a file is ignored by .eslintignore
         // but linted explicitly (by arcanist), a warning will be reported,
         // containing only: `{fatal:false,severity:1,message:...}`.
         if (strpos($offense['message'], "File ignored ") === 0) {

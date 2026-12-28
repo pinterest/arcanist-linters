@@ -140,7 +140,7 @@ final class GraphQLSchemaLinter extends NodeExternalLinter {
       ),
       'graphql-schema.dependencies' => array(
         'type' => 'optional map<string, string>',
-        'help' => pht('Map of dependencies names to version requirments.'),
+        'help' => pht('Map of dependencies names to version requirements.'),
       ),
     );
     return $options + parent::getLinterConfigurationOptions();
